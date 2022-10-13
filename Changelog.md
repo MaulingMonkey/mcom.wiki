@@ -12,6 +12,9 @@ Relax winapi::Interface requirement for mcom::Rc.  mcom::AsIUnknown is still req
 
 ## 0.1.1
 \[[docs](https://docs.rs/mcom/0.1.1/), [diff](https://github.com/MaulingMonkey/mcom/compare/v0.1.0...v0.1.1)\]
+[Rc::up_ref](https://docs.rs/mcom/0.1.1/mcom/struct.Rc.html#method.up_ref),
+[com](https://docs.rs/com/0.3/) and [wio](https://docs.rs/wio/0.2/) interop
 
 ## 0.1.0
 \[[docs](https://docs.rs/mcom/0.1.0/), [diff](https://github.com/MaulingMonkey/mcom/commits/v0.1.0)\]
+Initial release
